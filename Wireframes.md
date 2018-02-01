@@ -1,1 +1,16 @@
-STUB
+# Wireframes
+
+## Landing View
+[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-landing.png]]
+
+## Dashboard
+[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-dashboard.png]]
+
+## Account Settings
+[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-accounts.png]]
+
+## Search
+[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-food-search.png]]
+
+## Food Details
+[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-food-details.png]]

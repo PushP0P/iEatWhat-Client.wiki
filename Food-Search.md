@@ -16,3 +16,9 @@ The user should be able to mark if a search result was helpful or not as well as
 
 ## Search Results/History List Component
 As a user, I would like to be able to see my history, which would include previous searches and the results of them.
+
+## Food Details
+
+### Wireframe
+
+[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-food-details.png]]

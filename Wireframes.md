@@ -1,5 +1,3 @@
-# Wireframes
-
 ## Landing View
 [[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-landing.png]]
 

@@ -1,3 +1,3 @@
 Wireframe: 
 
-[[https://github.com/Push-IT/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-article.png]]
+[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-article.png]]

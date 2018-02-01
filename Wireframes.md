@@ -14,3 +14,9 @@
 
 ## Food Details
 [[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-food-details.png]]
+
+## Comment Component
+[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-comment.png]]
+
+## Article Component
+[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-article.png]]

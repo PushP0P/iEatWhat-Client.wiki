@@ -10,5 +10,3 @@ Allows user to give input on the accuracy of a search result.
 
 # Article Component
 Displays textual content.
-
-[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-article.png]]

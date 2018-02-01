@@ -1,10 +1,6 @@
 ## Search Bar Component
 Search bar should auto complete and make search requests as the information is typed in. Results should show as a list below the search bar.
 
-### Wireframe
-
-[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-food-search.png]]
-
 ## Search Query Services
 Users can query and receive results that are filtered based on their account search constraint settings. eg. Gluten intolerance would filter out products (and the products retailers) that contain gluten. Search results would also be ranked by relevancy to the users location.
 
@@ -18,7 +14,6 @@ The user should be able to mark if a search result was helpful or not as well as
 As a user, I would like to be able to see my history, which would include previous searches and the results of them.
 
 ## Food Details
+Displays information about a food item and allows for users to review and comment.
 
-### Wireframe
 
-[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-food-details.png]]

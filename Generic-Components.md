@@ -2,19 +2,13 @@
 * Vote Component
 * Article Component
 
-# Comments Component
+## Comments Component
+User can leave and edit their own comments where this feature is enabled.
 
-## Wireframe
-[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-comment.png]]
-
-# Vote Component
-
-## Wireframe
-Shown at the bottom of the `Food Details Component`
-
-[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-article.png]]
+## Vote Component
+Allows user to give input on the accuracy of a search result.
 
 # Article Component
+Displays textual content.
 
-## Wireframe
 [[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-article.png]]

@@ -18,3 +18,9 @@
 
 ## Article Component
 [[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-article.png]]
+
+## Admin Panel
+[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-admin-panel.png]]
+
+## Comment History
+[[https://github.com/PushP0P/iEatWhat-Client/raw/master/developer-resources/wireframes/wireframe-comment-history.png]]
